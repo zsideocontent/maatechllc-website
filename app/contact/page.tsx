@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import QualifyForm from "../components/QualifyForm";
+import BookingCalendar from "../components/BookingCalendar";
 
 export const metadata: Metadata = {
   title: "Book Your Tech Freedom Call | MAA Tech Agency",
@@ -26,7 +27,17 @@ export default function ContactPage() {
             anything is decided.
           </p>
         </div>
-        <div className="mx-auto max-w-xl px-6 lg:px-10">
+        <div className="mx-auto max-w-xl px-6 lg:px-10 space-y-8">
+          <BookingCalendar />
+
+          <div className="flex items-center gap-4">
+            <div className="h-px flex-1 bg-slate-200" />
+            <span className="text-xs font-bold uppercase tracking-widest text-slate-400">
+              Or send the details first
+            </span>
+            <div className="h-px flex-1 bg-slate-200" />
+          </div>
+
           <QualifyForm />
         </div>
       </main>
