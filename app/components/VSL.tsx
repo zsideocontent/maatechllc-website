@@ -48,7 +48,7 @@ export default function VSL() {
     <section className="py-16 lg:py-20">
       <Script src="https://fast.wistia.com/player.js" strategy="lazyOnload" />
       <Script
-        src="https://fast.wistia.com/embed/k3b51ep6j1.js"
+        src="https://fast.wistia.com/embed/sykw36g9wo.js"
         strategy="lazyOnload"
         type="module"
       />
@@ -56,17 +56,17 @@ export default function VSL() {
       <div className="mx-auto max-w-4xl px-6 lg:px-10">
         <div ref={wrapRef} className="relative neo-raised rounded-[2rem] p-3 sm:p-4">
           <style>{`
-            wistia-player[media-id='k3b51ep6j1']:not(:defined) {
-              background: center / contain no-repeat url('https://fast.wistia.com/embed/medias/k3b51ep6j1/swatch');
+            wistia-player[media-id='sykw36g9wo']:not(:defined) {
+              background: center / contain no-repeat url('https://fast.wistia.com/embed/medias/sykw36g9wo/swatch');
               display: block;
               filter: blur(5px);
-              padding-top: 63.96%;
+              padding-top: 56.25%;
               border-radius: 1.25rem;
             }
           `}</style>
           <div className="rounded-2xl overflow-hidden">
             {/* @ts-expect-error -- wistia-player is a custom element */}
-            <wistia-player media-id="k3b51ep6j1" aspect="1.5635179153094463" autoplay muted playsinline></wistia-player>
+            <wistia-player media-id="sykw36g9wo" aspect="1.7777777777777777" autoplay muted playsinline></wistia-player>
           </div>
 
           {!engaged && (
